@@ -5,6 +5,8 @@ My default public repo
 
 [ESP32](links_esp32.md)
 
+[reTerminal Sticky](reTerminal_Sticky.md)
+
 
 ## Interesting URLs
 <sub>(No particular order)<sub>
