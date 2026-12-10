@@ -1,6 +1,8 @@
 # me
-My default public repo
+This is my default public repo. Never take it as final.
 
+---
+## Projects pages
 [Do It Yourself](links_diy.md)
 
 [ESP32](links_esp32.md)
