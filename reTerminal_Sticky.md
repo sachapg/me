@@ -2,6 +2,8 @@
 
 [Seeedstudio Sticky](https://www.seeedstudio.com/sticky/)
 
-[reterminal-sticky-calculator](https://github.com/Lukilyy/reterminal-sticky-calculator)
+[reTerminal Sticky Calculator](https://github.com/Lukilyy/reterminal-sticky-calculator)
+
+[Stickyos.org](https://stickyos.org/)
 
 https://www.seeedstudio.com/sticky/playground/firmware/
