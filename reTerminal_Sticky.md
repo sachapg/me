@@ -7,3 +7,5 @@
 [Stickyos.org](https://stickyos.org/)
 
 https://www.seeedstudio.com/sticky/playground/firmware/
+
+https://github.com/estebangel-crypto/sticky-weather
